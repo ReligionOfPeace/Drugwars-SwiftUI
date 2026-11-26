@@ -1,7 +1,8 @@
 import SwiftUI
+import Combine
 
 @main
-struct MyAppApp: App {
+struct DrugwarsApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
